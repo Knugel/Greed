@@ -1,0 +1,234 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -173750993, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: RoomCluster_Arena_Mines
+  m_EditorClassIdentifier: 
+  m_guid: bebfcf35fbe4473ab29c39fd9731082a
+  m_guidHash: -1145201387
+  m_type: 1
+  m_mergePolicy: 0
+  m_invisible: 0
+  m_unique: 1
+  m_fixedLayout:
+    size: {x: 3, y: 4}
+    neighbors: 4:5,7:8,1:4,7:10,
+    grid: 0300000003000000ffffffffffffffff0000000002000000ffffffff0000000001000000ffffffff04000000ffffffff
+    encounters:
+      m_values:
+      - guid: dc1bad478a25a97459a8d96022db38e3
+        guidHash: -495256784
+      - guid: 0f41048c9e2578b4495b4428bf62c1b7
+        guidHash: -267880559
+      - guid: 4e78b9f9640042e49beed2e1e0867718
+        guidHash: 1832179558
+      - guid: 0fa4a336af2dfb74586ab856e7685557
+        guidHash: -1337097777
+      - guid: b59bf16d04132fd4d841bcd34a298052
+        guidHash: 582162105
+  m_clusters:
+    m_values:
+    - name: 
+      groups:
+        m_values:
+        - name: 
+          spawnChance: 1
+          branchWeight: 0
+          encounters:
+            m_values:
+            - weight:
+                m_weight: 1
+                m_luck:
+                  m_type: 0
+                  m_max: 0
+                m_requirements:
+                  operation: 0
+                  expression: '{0}'
+                  values:
+                    m_values: []
+                m_passAdjust:
+                  m_behavior: 0
+                  m_adjust: 0
+                  m_luckBehavior: 0
+                  m_luckAdjust:
+                    m_type: 0
+                    m_max: 0
+                  m_assignmentOp:
+                    name: =
+                    hash: 372029329
+                  m_property:
+                    guid: 
+                    guidHash: 0
+                  m_arithmeticOp:
+                    name: +
+                    hash: 372029319
+                  m_value: 0
+                m_failAdjust:
+                  m_behavior: 0
+                  m_adjust: 0
+                  m_luckBehavior: 0
+                  m_luckAdjust:
+                    m_type: 0
+                    m_max: 0
+                  m_assignmentOp:
+                    name: =
+                    hash: 372029329
+                  m_property:
+                    guid: 
+                    guidHash: 0
+                  m_arithmeticOp:
+                    name: +
+                    hash: 372029319
+                  m_value: 0
+                serialized: 1
+              count:
+                min: 1
+                max: 1
+              direction: 0
+              encounters:
+                m_values:
+                - guid: 4741ca5d25a2c6746a9775b32ea5a42f
+                  guidHash: 685334595
+              tileset:
+                guid: 
+                guidHash: 0
+              serialized: 1
+          serialized: 1
+        - name: 
+          spawnChance: 1
+          branchWeight: 0
+          encounters:
+            m_values:
+            - weight:
+                m_weight: 1
+                m_luck:
+                  m_type: 0
+                  m_max: 0
+                m_requirements:
+                  operation: 0
+                  expression: '{0}'
+                  values:
+                    m_values: []
+                m_passAdjust:
+                  m_behavior: 0
+                  m_adjust: 0
+                  m_luckBehavior: 0
+                  m_luckAdjust:
+                    m_type: 0
+                    m_max: 0
+                  m_assignmentOp:
+                    name: =
+                    hash: 372029329
+                  m_property:
+                    guid: 
+                    guidHash: 0
+                  m_arithmeticOp:
+                    name: +
+                    hash: 372029319
+                  m_value: 0
+                m_failAdjust:
+                  m_behavior: 0
+                  m_adjust: 0
+                  m_luckBehavior: 0
+                  m_luckAdjust:
+                    m_type: 0
+                    m_max: 0
+                  m_assignmentOp:
+                    name: =
+                    hash: 372029329
+                  m_property:
+                    guid: 
+                    guidHash: 0
+                  m_arithmeticOp:
+                    name: +
+                    hash: 372029319
+                  m_value: 0
+                serialized: 1
+              count:
+                min: 1
+                max: 1
+              direction: 0
+              encounters:
+                m_values:
+                - guid: 9a37e6682fde7b443a260116a658d0a3
+                  guidHash: 588408737
+              tileset:
+                guid: 
+                guidHash: 0
+              serialized: 1
+          serialized: 1
+        - name: 
+          spawnChance: 1
+          branchWeight: 0
+          encounters:
+            m_values:
+            - weight:
+                m_weight: 1
+                m_luck:
+                  m_type: 0
+                  m_max: 0
+                m_requirements:
+                  operation: 0
+                  expression: '{0}'
+                  values:
+                    m_values: []
+                m_passAdjust:
+                  m_behavior: 0
+                  m_adjust: 0
+                  m_luckBehavior: 0
+                  m_luckAdjust:
+                    m_type: 0
+                    m_max: 0
+                  m_assignmentOp:
+                    name: =
+                    hash: 372029329
+                  m_property:
+                    guid: 
+                    guidHash: 0
+                  m_arithmeticOp:
+                    name: +
+                    hash: 372029319
+                  m_value: 0
+                m_failAdjust:
+                  m_behavior: 0
+                  m_adjust: 0
+                  m_luckBehavior: 0
+                  m_luckAdjust:
+                    m_type: 0
+                    m_max: 0
+                  m_assignmentOp:
+                    name: =
+                    hash: 372029329
+                  m_property:
+                    guid: 
+                    guidHash: 0
+                  m_arithmeticOp:
+                    name: +
+                    hash: 372029319
+                  m_value: 0
+                serialized: 1
+              count:
+                min: 1
+                max: 1
+              direction: 0
+              encounters:
+                m_values:
+                - guid: 4859d3e64208f27409b15506149a3aef
+                  guidHash: -575885283
+              tileset:
+                guid: 
+                guidHash: 0
+              serialized: 1
+          serialized: 1
+  m_commonModule: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

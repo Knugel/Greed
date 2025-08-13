@@ -1,0 +1,306 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-5488194117216839864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 84590457, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: TitleModule
+  m_EditorClassIdentifier: 
+  m_isDefault: 0
+  m_showTitleCard: 1
+  m_title: Laboratory
+  m_subTitle:
+    m_id: 0
+--- !u!114 &-154270442101589359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1483373134, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: DataStoreModule
+  m_EditorClassIdentifier: 
+  m_isDefault: 0
+  m_dataStore:
+    m_values:
+    - m_key: nugget
+      m_data:
+        guid: dcc138052d8df2742b5ba1bd8948bea0
+        guidHash: -1936669182
+    - m_key: gold
+      m_data:
+        guid: b4b73bbfa9ed02c469090bc3384d010b
+        guidHash: 892077204
+    - m_key: gold_large
+      m_data:
+        guid: 7f667a848d4d78e4a94dc0a42623c1e0
+        guidHash: -525035943
+    - m_key: gold_ore
+      m_data:
+        guid: b4b73bbfa9ed02c469090bc3384d010b
+        guidHash: 892077204
+    - m_key: gold_ore_large
+      m_data:
+        guid: 7f667a848d4d78e4a94dc0a42623c1e0
+        guidHash: -525035943
+    - m_key: thorium
+      m_data:
+        guid: a7587b19789502f438ec4e873a5c5c83
+        guidHash: -1715378173
+    - m_key: chest_common
+      m_data:
+        guid: 56ba2f177f7ee9f4b9bb95afa2d9fcb9
+        guidHash: 2076336591
+    - m_key: chest_resource
+      m_data:
+        guid: 98abc57cd34667f44ab88b56839e30cb
+        guidHash: -1898061279
+    - m_key: chest_large
+      m_data:
+        guid: eea7e0f50363bb544862a11e549ef598
+        guidHash: 1541952048
+    - m_key: chest_rare
+      m_data:
+        guid: a7ac4b1b43092d54fb2cc8f76c0dae81
+        guidHash: 873704091
+    - m_key: chest_cursed
+      m_data:
+        guid: f11763aef34053e4cb680344001f114a
+        guidHash: -1810267996
+    - m_key: rock
+      m_data:
+        guid: 29b0fa682a1bdd043917440591310d36
+        guidHash: 786244516
+    - m_key: prop
+      m_data:
+        guid: 0d0006ee8b5c4424ea023973e0c3fcc4
+        guidHash: -1950595377
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2147137424, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: Floor_Arena_Laboratory
+  m_EditorClassIdentifier: 
+  m_guid: 396ea3952f9d4d1c8bf6a350eacc95e6
+  m_guidHash: 1461491522
+  m_hudFlags: -1
+  m_music:
+    guid: aef28b3bfb9c9684da8f18edb00daf3e
+    guidHash: 1438383888
+  m_tileset:
+    guid: 8d1a24aceabf161478b7eaec80f06755
+    guidHash: -2124374879
+  m_autosave: 3
+  m_autoSpawnPlayers: 1
+  m_autoFadeFromBlack: 1
+  m_allowGlobalClusters: 1
+  m_runCutscenes: 0
+  m_noGameOverAudio: 0
+  m_showOnGameOver: 1
+  m_startRoomIndex: 0
+  m_timerScale: 1
+  m_difficulty: 2
+  m_brightnessOverride:
+    overrideBrightnessExtents: 1
+    brightnessExtents:
+      min: 0.3
+      max: 0.85
+  m_loadFlag:
+    guid: 
+    guidHash: 0
+  m_unloadFlag:
+    guid: c8b55675110a285418255b0638314778
+    guidHash: 310032813
+  m_weightedLayers:
+  - m_values:
+    - weight:
+        m_weight: 1
+        m_luck:
+          m_type: 0
+          m_max: 0
+        m_requirements:
+          operation: 0
+          expression: '{0}'
+          values:
+            m_values: []
+        m_passAdjust:
+          m_behavior: 0
+          m_adjust: 0
+          m_luckBehavior: 0
+          m_luckAdjust:
+            m_type: 0
+            m_max: 0
+          m_assignmentOp:
+            name: =
+            hash: 372029329
+          m_property:
+            guid: 
+            guidHash: 0
+          m_arithmeticOp:
+            name: +
+            hash: 372029319
+          m_value: 0
+        m_failAdjust:
+          m_behavior: 0
+          m_adjust: 0
+          m_luckBehavior: 0
+          m_luckAdjust:
+            m_type: 0
+            m_max: 0
+          m_assignmentOp:
+            name: =
+            hash: 372029329
+          m_property:
+            guid: 
+            guidHash: 0
+          m_arithmeticOp:
+            name: +
+            hash: 372029319
+          m_value: 0
+        serialized: 1
+      cluster:
+        guid: 9b53eb2ff578fa04a969fdfedf570370
+        guidHash: 729947039
+  m_branches:
+    m_values:
+    - name: default
+      floor:
+        guid: 30c6639cee2dff94fae68db5a5aa708c
+        guidHash: 283755753
+      player:
+        guid: 
+        guidHash: 0
+  m_victoryBranch: 
+  m_defeatBranch: 
+  m_surrenderBranch: 
+  m_enemies:
+    guid: 
+    guidHash: 0
+  m_extras:
+    guid: a46a1efd58f6db94f8da58e4981908d6
+    guidHash: 1268537732
+  m_popcaps:
+    m_values:
+    - room:
+        guid: c4da70f1d186bcc468da00833d9e0142
+        guidHash: -1477532873
+      popcap: 17
+    - room:
+        guid: c5ac2de8f76281d46b94ce81126d2e96
+        guidHash: 515219180
+      popcap: 24
+    - room:
+        guid: 8c3f8748a48fa2e4f88dacc706d3d27f
+        guidHash: -747162162
+      popcap: 24
+    - room:
+        guid: 8a34aaba7528f6a48b9972e987edcd88
+        guidHash: 1278520410
+      popcap: 27
+  m_statMap:
+    m_values:
+    - team: 1
+      statList:
+        guid: aefd1554d2b9e5c4cb6424c04b24dddc
+        guidHash: -628796000
+    - team: 2
+      statList:
+        guid: aefd1554d2b9e5c4cb6424c04b24dddc
+        guidHash: -628796000
+    - team: 0
+      statList:
+        guid: 739c886b2a98e65428aaad532e9aac94
+        guidHash: -1551151145
+    - team: 3
+      statList:
+        guid: 739c886b2a98e65428aaad532e9aac94
+        guidHash: -1551151145
+  m_coopStatMap:
+    m_values:
+    - team: 1
+      statList:
+        guid: aefd1554d2b9e5c4cb6424c04b24dddc
+        guidHash: -628796000
+    - team: 2
+      statList:
+        guid: aefd1554d2b9e5c4cb6424c04b24dddc
+        guidHash: -628796000
+    - team: 0
+      statList:
+        guid: 739c886b2a98e65428aaad532e9aac94
+        guidHash: -1551151145
+    - team: 3
+      statList:
+        guid: 739c886b2a98e65428aaad532e9aac94
+        guidHash: -1551151145
+  m_costList:
+    guid: e45f7efcc498aca42a9de66d9b6e56b4
+    guidHash: -1986725098
+  m_commonModule: {fileID: 953564813623276059}
+  m_titleModule: {fileID: -5488194117216839864}
+  m_dataStoreModule: {fileID: -154270442101589359}
+  m_costModifierModule: {fileID: 0}
+  m_behaviorModule: {fileID: 11400000, guid: 9ebcefa3fd874444c9e8ee9c74851aa4, type: 2}
+  m_tagModule: {fileID: 11400000, guid: 873abd8c837f108478f167681c7990bf, type: 2}
+  m_globalModifierModule: {fileID: 11400000, guid: 7b2110878bfb9e543a1e187d1526fc76, type: 2}
+  m_globalSwapModule: {fileID: 11400000, guid: 2d5227054ec8d93419b0988c97b3ab60, type: 2}
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &953564813623276059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1370092402, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: CommonModule
+  m_EditorClassIdentifier: 
+  m_isDefault: 0
+  m_commonProperties:
+    common:
+      guid: 
+      guidHash: 0
+    properties:
+      icons:
+        m_sprites:
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+      displayName:
+        m_id: 768919089
+      description:
+        m_id: 0
+      flavor:
+        m_id: 0
+      color:
+        guid: 
+        guidHash: 0
+      palette:
+        guid: 
+        guidHash: 0
+      tags:
+        m_tags:
+          m_values: []

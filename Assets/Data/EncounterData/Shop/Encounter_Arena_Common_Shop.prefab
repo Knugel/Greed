@@ -1,0 +1,1770 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &241168778355626927
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8916378453717208111}
+  - component: {fileID: 3833392912665452457}
+  - component: {fileID: 6599773496265348729}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Pillow_Shim_Mixed
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8916378453717208111
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 241168778355626927}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.2299986, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3833392912665452457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 241168778355626927}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 7614e9df86529f74794e9e120a1015c5
+    guidHash: 761632413
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &6599773496265348729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 241168778355626927}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 438920fb11e23d340a306a5f8d957dc2
+        guidHash: -2035965961
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &260751443019003913
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7059746585102751040}
+  - component: {fileID: 7606826702441209381}
+  m_Layer: 0
+  m_Name: Tilemap (146)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7059746585102751040
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260751443019003913}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7606826702441209381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260751443019003913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1020188765, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_positions:
+  - {x: -0.8, y: 0, z: 0.8}
+  - {x: 24.8, y: 0, z: 5.6}
+  - {x: 20, y: 0, z: 7.2}
+  - {x: 20, y: 0, z: 5.6}
+  - {x: 20, y: 0, z: 4}
+  - {x: 20, y: 0, z: 2.4}
+  - {x: 20, y: 0, z: 0.8}
+  - {x: 20, y: 0, z: -0.8}
+  - {x: 20, y: 0, z: -2.4}
+  - {x: 20, y: 0, z: -4}
+  - {x: 20, y: 0, z: -5.6}
+  - {x: 20, y: 0, z: -7.2}
+  - {x: 21.6, y: 0, z: -7.2}
+  - {x: 23.2, y: 0, z: -7.2}
+  - {x: 24.8, y: 0, z: -7.2}
+  - {x: 26.4, y: 0, z: -7.2}
+  - {x: 28, y: 0, z: -7.2}
+  - {x: 29.6, y: 0, z: -7.2}
+  - {x: 29.6, y: 0, z: -5.6}
+  - {x: 28, y: 0, z: -5.6}
+  - {x: 26.4, y: 0, z: -5.6}
+  - {x: 24.8, y: 0, z: -5.6}
+  - {x: 23.2, y: 0, z: -5.6}
+  - {x: 21.6, y: 0, z: -5.6}
+  - {x: 21.6, y: 0, z: -4}
+  - {x: 23.2, y: 0, z: -4}
+  - {x: 24.8, y: 0, z: -4}
+  - {x: 26.4, y: 0, z: -4}
+  - {x: 28, y: 0, z: -4}
+  - {x: 28, y: 0, z: -2.4}
+  - {x: 29.6, y: 0, z: -2.4}
+  - {x: 26.4, y: 0, z: -2.4}
+  - {x: 24.8, y: 0, z: -2.4}
+  - {x: 23.2, y: 0, z: -2.4}
+  - {x: 29.6, y: 0, z: -4}
+  - {x: 21.6, y: 0, z: -2.4}
+  - {x: 21.6, y: 0, z: -0.8}
+  - {x: 23.2, y: 0, z: -0.8}
+  - {x: 24.8, y: 0, z: -0.8}
+  - {x: 26.4, y: 0, z: -0.8}
+  - {x: 28, y: 0, z: -0.8}
+  - {x: 29.6, y: 0, z: -0.8}
+  - {x: 29.6, y: 0, z: 0.8}
+  - {x: 28, y: 0, z: 0.8}
+  - {x: 26.4, y: 0, z: 0.8}
+  - {x: 24.8, y: 0, z: 0.8}
+  - {x: 23.2, y: 0, z: 0.8}
+  - {x: 21.6, y: 0, z: 0.8}
+  - {x: 21.6, y: 0, z: 2.4}
+  - {x: 21.6, y: 0, z: 5.6}
+  - {x: 21.6, y: 0, z: 7.2}
+  - {x: 23.2, y: 0, z: 7.2}
+  - {x: 23.2, y: 0, z: 5.6}
+  - {x: 23.2, y: 0, z: 4}
+  - {x: 23.2, y: 0, z: 2.4}
+  - {x: 24.8, y: 0, z: 7.2}
+  - {x: 26.4, y: 0, z: 7.2}
+  - {x: 26.4, y: 0, z: 5.6}
+  - {x: 24.8, y: 0, z: 4}
+  - {x: 24.8, y: 0, z: 2.4}
+  - {x: 26.4, y: 0, z: 2.4}
+  - {x: 26.4, y: 0, z: 4}
+  - {x: 28, y: 0, z: 2.4}
+  - {x: 29.6, y: 0, z: 2.4}
+  - {x: 29.6, y: 0, z: 4}
+  - {x: 29.6, y: 0, z: 5.6}
+  - {x: 29.6, y: 0, z: 7.2}
+  - {x: 28, y: 0, z: 7.2}
+  - {x: 28, y: 0, z: 8.8}
+  - {x: 28, y: 0, z: 4}
+  - {x: 21.6, y: 0, z: 4}
+  - {x: 28, y: 0, z: 5.6}
+  - {x: -29.6, y: 0, z: 7.2}
+  - {x: -28, y: 0, z: 7.2}
+  - {x: -26.4, y: 0, z: 7.2}
+  - {x: -24.8, y: 0, z: 7.2}
+  - {x: -23.2, y: 0, z: 7.2}
+  - {x: -21.6, y: 0, z: 7.2}
+  - {x: -20, y: 0, z: 7.2}
+  - {x: -28, y: 0, z: 5.6}
+  - {x: -29.6, y: 0, z: -7.2}
+  - {x: -29.6, y: 0, z: -5.6}
+  - {x: -29.6, y: 0, z: -4}
+  - {x: -29.6, y: 0, z: -2.4}
+  - {x: -29.6, y: 0, z: -0.8}
+  - {x: -29.6, y: 0, z: 0.8}
+  - {x: -29.6, y: 0, z: 2.4}
+  - {x: -29.6, y: 0, z: 4}
+  - {x: -29.6, y: 0, z: 5.6}
+  - {x: -28, y: 0, z: -7.2}
+  - {x: -28, y: 0, z: -5.6}
+  - {x: -28, y: 0, z: -4}
+  - {x: -28, y: 0, z: -2.4}
+  - {x: -28, y: 0, z: -0.8}
+  - {x: -28, y: 0, z: 0.8}
+  - {x: -28, y: 0, z: 2.4}
+  - {x: -28, y: 0, z: 4}
+  - {x: -26.4, y: 0, z: -7.2}
+  - {x: -26.4, y: 0, z: -5.6}
+  - {x: -26.4, y: 0, z: -4}
+  - {x: -26.4, y: 0, z: -2.4}
+  - {x: -26.4, y: 0, z: -0.8}
+  - {x: -26.4, y: 0, z: 0.8}
+  - {x: -26.4, y: 0, z: 2.4}
+  - {x: -26.4, y: 0, z: 4}
+  - {x: -26.4, y: 0, z: 5.6}
+  - {x: -24.8, y: 0, z: -7.2}
+  - {x: -24.8, y: 0, z: -5.6}
+  - {x: -24.8, y: 0, z: -4}
+  - {x: -24.8, y: 0, z: -2.4}
+  - {x: -24.8, y: 0, z: -0.8}
+  - {x: -24.8, y: 0, z: 0.8}
+  - {x: -24.8, y: 0, z: 2.4}
+  - {x: -24.8, y: 0, z: 4}
+  - {x: -24.8, y: 0, z: 5.6}
+  - {x: -23.2, y: 0, z: -7.2}
+  - {x: -23.2, y: 0, z: -5.6}
+  - {x: -23.2, y: 0, z: -4}
+  - {x: -23.2, y: 0, z: -2.4}
+  - {x: -23.2, y: 0, z: -0.8}
+  - {x: -23.2, y: 0, z: 0.8}
+  - {x: -23.2, y: 0, z: 2.4}
+  - {x: -23.2, y: 0, z: 4}
+  - {x: -23.2, y: 0, z: 5.6}
+  - {x: -21.6, y: 0, z: -7.2}
+  - {x: -21.6, y: 0, z: -5.6}
+  - {x: -21.6, y: 0, z: -4}
+  - {x: -21.6, y: 0, z: -2.4}
+  - {x: -21.6, y: 0, z: -0.8}
+  - {x: -21.6, y: 0, z: 0.8}
+  - {x: -21.6, y: 0, z: 2.4}
+  - {x: -21.6, y: 0, z: 4}
+  - {x: -21.6, y: 0, z: 5.6}
+  - {x: -20, y: 0, z: -7.2}
+  - {x: -20, y: 0, z: -5.6}
+  - {x: -20, y: 0, z: -4}
+  - {x: -20, y: 0, z: -2.4}
+  - {x: -20, y: 0, z: -0.8}
+  - {x: -20, y: 0, z: 0.8}
+  - {x: -20, y: 0, z: 2.4}
+  - {x: -20, y: 0, z: 4}
+  - {x: -20, y: 0, z: 5.6}
+  - {x: -13.6, y: 0, z: 2.4}
+  - {x: 13.6, y: 0, z: 2.4}
+  - {x: -7.2, y: 0, z: 5.6}
+  - {x: 5.6, y: 0, z: 5.6}
+  m_entityDatas:
+  - guid: 155db00717d3acf42a315aaefceaf577
+    guidHash: 2055049802
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: 9ce5b8c5f12cfe249846e9e432196988
+    guidHash: -1232255587
+  - guid: c7fcfc6b44417384aa3576d402573f29
+    guidHash: 162214224
+  - guid: e73c602fef5e80c4f905fce6b127e343
+    guidHash: 192816899
+  - guid: 598c936a19d2fa947b57ab83e130d06f
+    guidHash: 504951858
+  - guid: bf6e662e364b95443bc1d855cfd1cb87
+    guidHash: -1590852082
+--- !u!1 &702870314806630950
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 841458135889609427}
+  - component: {fileID: 7104017068479420924}
+  - component: {fileID: 8459948291927459011}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Rug_Shim_01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &841458135889609427
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 702870314806630950}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 10.06, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7104017068479420924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 702870314806630950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 06aef48c8d1a85e44ad760bf44a9b474
+    guidHash: -177892222
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &8459948291927459011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 702870314806630950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 6266823bde6030047a091c9a02d75b53
+        guidHash: -615615702
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &1056999544015560444
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3453205363250260157}
+  - component: {fileID: 3622762954462683388}
+  - component: {fileID: 5136124393592552359}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Pillow_Shim_Rare
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3453205363250260157
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056999544015560444}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -9.36, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3622762954462683388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056999544015560444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 7614e9df86529f74794e9e120a1015c5
+    guidHash: 761632413
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &5136124393592552359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056999544015560444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 0df7f3d44a4484a4d976de4587ae093b
+        guidHash: -397813717
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &1413028126035642408
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 443668993172321016}
+  - component: {fileID: 5523612482995924285}
+  - component: {fileID: 3494635710382365028}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Plate_Shim
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &443668993172321016
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1413028126035642408}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.03999901, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5523612482995924285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1413028126035642408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 928e4765d05a17346ab83593965e0482
+    guidHash: 518418231
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &3494635710382365028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1413028126035642408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 4d350cd96884c614d89675aac16d61c9
+        guidHash: -1882810780
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &4361830563865745229
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4684719459796496798}
+  - component: {fileID: 6331937357943154803}
+  - component: {fileID: 5941168762644239217}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Pillow_Shim_Common
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4684719459796496798
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4361830563865745229}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -6.47, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6331937357943154803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4361830563865745229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 7614e9df86529f74794e9e120a1015c5
+    guidHash: 761632413
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &5941168762644239217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4361830563865745229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 9ff73814eba97f7498510027184ed4c9
+        guidHash: 1098561915
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &7209737261336851397
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6468103036130346537}
+  - component: {fileID: 772750527186102603}
+  - component: {fileID: 4635783760039931792}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Rug_Shim
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6468103036130346537
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7209737261336851397}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 3.5100012, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &772750527186102603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7209737261336851397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 06aef48c8d1a85e44ad760bf44a9b474
+    guidHash: -177892222
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &4635783760039931792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7209737261336851397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 1295614958ed0e445a4042a0c1ccd193
+        guidHash: 75381766
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &7293562443645710957
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2479114783390768674}
+  - component: {fileID: 7999373879354513726}
+  m_Layer: 0
+  m_Name: PilferShop_RugRound_Medium_Shim
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2479114783390768674
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7293562443645710957}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 3.79}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7999373879354513726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7293562443645710957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: c730c150cdb7b0a439c796e1fecccd6b
+    guidHash: 771871182
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &7925596091464253586
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1425907247033739355}
+  - component: {fileID: 4158576461438857951}
+  m_Layer: 0
+  m_Name: Encounter_Arena_Common_Shop
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1425907247033739355
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7925596091464253586}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7059746585102751040}
+  - {fileID: 2479114783390768674}
+  - {fileID: 4684719459796496798}
+  - {fileID: 8916378453717208111}
+  - {fileID: 3453205363250260157}
+  - {fileID: 443668993172321016}
+  - {fileID: 6468103036130346537}
+  - {fileID: 2365806288629144922}
+  - {fileID: 841458135889609427}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4158576461438857951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7925596091464253586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2061548924, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_guid:
+    m_guid: 75b6f54fbb294aa189e3b1ae42638858
+    m_hash: 1728733051
+  m_captureGroup: 1
+  m_room:
+    guid: 8c3f8748a48fa2e4f88dacc706d3d27f
+    guidHash: -747162162
+  m_music:
+    guid: f61b755a27c2cf340b35a0698c0257d5
+    guidHash: -580362089
+  m_tileset:
+    guid: 1fb9f47eb00f895448bc6b8077244d60
+    guidHash: 420382861
+  m_flag:
+    guid: 
+    guidHash: 0
+  m_showRoomPreview: 1
+  m_extraWeight: 1
+  m_isHidden: 0
+  m_isSafeSpace: 1
+  m_isBoss: 0
+  m_autoAdjustPopcap: 1
+  m_popcapMultiplier: 1
+  m_frequency: 0
+  m_spawnPosition: {x: 0, y: 0, z: -6}
+  m_tags:
+    m_tags:
+      m_values:
+      - guid: 46eb83383965bd742b45e00a6b6d7a07
+        guidHash: -1192768597
+  m_visibleResources:
+    m_values: []
+  m_spawnerOverrides:
+    m_values:
+    - m_type:
+        guid: 753872f5b5ca9d843b16eb774a292a1a
+        guidHash: 493751423
+      m_amount: 3
+    - m_type:
+        guid: c81dc1e5e791b214584093085c8ac07a
+        guidHash: 1953079120
+      m_amount: 1
+    - m_type:
+        guid: 242d9c5e0f6a42144bd20f4843d08649
+        guidHash: 1358347186
+      m_amount: 1
+    - m_type:
+        guid: d508cc227a512a245945701d2f1dbec9
+        guidHash: 502057225
+      m_amount: 1
+    - m_type:
+        guid: 49902cb848359f843a2f17a1531d4c16
+        guidHash: -1394500891
+      m_amount: 1
+    - m_type:
+        guid: 9de509062b156e44e9bbc1d495fd4c19
+        guidHash: 2048614442
+      m_amount: 1
+    - m_type:
+        guid: d990711cff65c944aaf249b4f952bb63
+        guidHash: 1437449283
+      m_amount: 1
+    - m_type:
+        guid: c2c86b3eddc123c4cb37559be5edc121
+        guidHash: -1626771576
+      m_amount: 1
+  m_prohibitedEnemyTags:
+    m_values: []
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_tilesetBlacklistType: 0
+  m_tilesetBlacklist:
+    m_values: []
+  m_overridePlayableBounds: 1
+  m_playableBounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 19.2, y: 50, z: 8}
+  m_overrideDoorBounds: 0
+  m_doorBounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 19.2, y: 0, z: 8}
+  m_hasCustomDoors: 0
+  m_doors: []
+  m_hasDoorRequirements: 0
+  m_doorRequirements: []
+  m_hasSequence: 0
+  m_sequence:
+    name: 
+    groups:
+      m_values: []
+  references:
+    version: 2
+    RefIds: []
+--- !u!1 &9051769820458490150
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2365806288629144922}
+  - component: {fileID: 9112057613927313502}
+  - component: {fileID: 6387975611104726338}
+  m_Layer: 0
+  m_Name: PilferShop_Slot_Rug_Shim
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2365806288629144922
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9051769820458490150}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 6.7800016, y: 0, z: -2.08}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1425907247033739355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9112057613927313502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9051769820458490150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -610550449, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_data:
+    guid: 06aef48c8d1a85e44ad760bf44a9b474
+    guidHash: -177892222
+  m_talkData:
+    guid: 
+    guidHash: 0
+  m_entityDataOverride:
+    guid: 
+    guidHash: 0
+  m_requirements:
+    operation: 0
+    expression: '{0}'
+    values:
+      m_values: []
+  m_retryPolicy: 0
+  m_offset: {x: 0, y: 0, z: 0}
+  m_poof: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &6387975611104726338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9051769820458490150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1754705964, guid: 63c6203f9b89a1d4cbe069012303f52c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_owner: {fileID: 0}
+  m_link: {fileID: 0}
+  m_animationOverride:
+    guid: 
+    guidHash: 0
+  m_startingAnimationState:
+    value: 0
+  m_animationMask:
+    value: -1
+  m_tags:
+    m_tags:
+      m_values: []
+  m_dataStore:
+    m_values:
+    - m_key: loot
+      m_data:
+        guid: 1295614958ed0e445a4042a0c1ccd193
+        guidHash: 75381766
+  m_valueStore:
+    m_values: []
+  m_stringStore:
+    m_values: []
+  m_startStunned: 0
+  m_behaviors:
+    m_values: []
+  m_baseStatKeys:
+    m_values: []
+  m_toggleStateOverride: 0
+  m_overrideMaxToggleCount: 0
+  m_maxToggleCount: 1
+  m_captureOverride:
+    guid: 
+    guidHash: 0
+  m_filterMask: 0
+  m_carry: {fileID: 0}
+  m_chase: {fileID: 0}
+  m_chaseDistance: 0
+  m_chaseOffset: {x: 0, y: 0, z: 0}
+  m_orbit: {fileID: 0}
+  m_orbitDirection: 0
+  m_triggerScale: 1
+  m_overrideDefaultFacing: 0
+  m_defaultFacing: {x: 0, y: 0, z: 0}
+  m_overrideObstacleSettings: 0
+  m_groundObstacle: 0
+  m_airObstacle: 0
+  m_floorObstacle: 0
+  m_overrideActiveCosts: 0
+  m_activeCosts: 0
+  m_costGroups:
+    m_values: []
+  m_spawnEvents:
+    m_values: []
+  m_statusEffects:
+    m_values: []
+  m_portalBehaviorOverride: 0
+  m_portalBranchOverride: 
+  m_roomClusterOverride:
+    guid: 
+    guidHash: 0
+  m_portalContinueCaptureOverride:
+    guid: 
+    guidHash: 0
+  m_interactionMask: 0
+  m_interactableOverride: 0
+  m_promptMask: 0
+  m_promptPopup:
+    guid: 
+    guidHash: 0
+  m_promptText:
+    m_id: 0
+  m_promptTextSecondary:
+    m_id: 0
+  references:
+    version: 2
+    RefIds: []

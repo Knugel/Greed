@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_GUID: 7d22898edc28a194ba79e7704343b683
+  m_SerializeEntries:
+  - m_GUID: 01173441a3fb58e4a9cf48de1ea29cbf
+    m_Address: SpawnTable_Waves_Mines_Easy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 01b57846a4c5278418635e0dcb5b091d
+    m_Address: Floor_Arena_Mine
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0783eccbe4569974c8212625473d055f
+    m_Address: Encounter_Arena_Mines
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - prefab
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f41048c9e2578b4495b4428bf62c1b7
+    m_Address: EncounterGroup_Arena_Common_Relic_Unlocked
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fa4a336af2dfb74586ab856e7685557
+    m_Address: EncounterGroup_Arena_Common_Shop
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25b91cbaa712c9b41bbefe867d09b547
+    m_Address: Start_Wave
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - behavior
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b5df7f4c07ba8846a1a99d5e97d2eda
+    m_Address: RoomCluster_Mines_Boss
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48bdef4bfdb9cbe4bb547d8dcfcf3342
+    m_Address: RoomCluster_Arena_Mines
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48fa0a42aa2a5474483558c59b8c99cb
+    m_Address: EncounterGroup_Arena_Common_Relic
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e78b9f9640042e49beed2e1e0867718
+    m_Address: EncounterGroup_Arena_Common_Altar
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 591899f36e5f03141a41366fa3bfde28
+    m_Address: Mod
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - prefab
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64cf167f0ae9a5f44b27b8e820947bf6
+    m_Address: Floor_Mines_Boss
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ae31888099259849b38d768fd4c4d24
+    m_Address: SpawnTable_Waves_Mines_Medium
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b53eb2ff578fa04a969fdfedf570370
+    m_Address: RoomCluster_Arena_Laboratory
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b59bf16d04132fd4d841bcd34a298052
+    m_Address: EncounterGroup_Arena_Common_End
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc1bad478a25a97459a8d96022db38e3
+    m_Address: EncounterGroup_Arena_Mines
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df996de5cca4fa24db71ece9234372f1
+    m_Address: Encounter_Arena_Common_Shop
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - prefab
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e54a27b455142f045b872640078c7d58
+    m_Address: Set_Invincible
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - behavior
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eca63a98474bf8841a7bb326369525c4
+    m_Address: Floor_Arena_Laboratory
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f03cdc9d96d4931409e3c792850621d3
+    m_Address: English
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f09b929625d45b6499d4a97b171202f0
+    m_Address: SpawnTable_Waves_Mines_Hard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe3b7b0ca13b0754f8e5f9261e0cf3b1
+    m_Address: ModData
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - data
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 339309aacfb432747a53dd46ad350b9f, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: df865745c0e4c3442ac98d79ffd4b075, type: 2}
+    - {fileID: 11400000, guid: c9af99097961cfa41a94f2bc23cb030d, type: 2}
